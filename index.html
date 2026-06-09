@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SCREEN (ONLY THIS VISIBLE FIRST) -->
+<div id="home" class="screen">
+  <h1>TIC TAC TOE</h1>
+  <button onclick="goSetup()">START GAME</button>
+</div>
+
+<!-- SETUP SCREEN (IMPROVED UI) -->
+<div id="setup" class="screen hidden">
+
+  <div class="card">
+    <h2>Game Setup</h2>
+
+    <div class="group">
+      <label>Choose Grid</label>
+      <select id="grid">
+        <option value="3">3 x 3</option>
+        <option value="4">4 x 4</option>
+        <option value="5">5 x 5</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label>Game Mode</label>
+      <select id="mode">
+        <option value="pvp">Player vs Player</option>
+        <option value="pvc">Player vs Computer</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label>Choose Symbol</label>
+      <select id="symbol">
+        <option value="X">X (First Player)</option>
+        <option value="O">O (First Player)</option>
+      </select>
+    </div>
+
+    <button onclick="startGame()">START GAME</button>
+  </div>
+
+</div>
+
+<!-- GAME -->
+<div id="game" class="screen hidden">
+  <h2 id="turn"></h2>
+  <div id="board"></div>
+</div>
+
+<!-- RESULT POPUP (HIDDEN ALWAYS INITIALLY) -->
+<div id="popup" class="popup hidden">
+  <h2 id="result"></h2>
+  <button onclick="restart()">RESTART</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
